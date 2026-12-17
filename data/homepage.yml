@@ -1,27 +1,21 @@
 
-number:       91
-title:        Algoritmi al potere
-date:         2026-12-16T19:30:00+02:00
+number:       92
+title:        Coming soon!
+date:         2027-01-27T20:15:00+02:00
 live:         true
 
-background:   /assets/images/graphics/header.jpg
+background:   /assets/images/graphics/header-fallback.jpg
 
-ticket_link:  https://tinyurl.com/speck91
+ticket_link:  null
 info_link:    https://t.me/speckandtech
 
 location:
-  name:       MUSE - Museo delle Scienze
-  link:       https://maps.app.goo.gl/ved54Kv9CwnxKEzi8
+  name:       Centro Giovani - Smart Lab
+  link:       https://maps.app.goo.gl/6b1ZYv8JNTHCJLXi7
 
 
 partner:
   title:      null
   name:       null
-  logo:       /assets/images/partners/muse.webp
-  link:       https://www.muse.it
-
-sponsor:
-  title:      null
-  name:       null
-  logo:       /assets/images/sponsors/devin.png
-  link:       https://www.devin.ai
+  logo:       https://stationfortransformation.eu/wp-content/uploads/2024/11/Stationfortransformation_logo_.png
+  link:       https://stationfortransformation.eu
